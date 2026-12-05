@@ -1,0 +1,675 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Heredamos · Abogados de herencias en Barcelona</title>
+<meta name="description" content="Abogados especialistas en herencias y derecho sucesorio catalán en Barcelona. Plazo máximo de 2 meses y precio cerrado desde el primer día. Primera consulta gratuita.">
+<meta name="theme-color" content="#1D2B3F">
+<link rel="icon" href="assets/img/logo.webp">
+<link rel="preload" href="assets/fonts/Merriweather.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/OpenSans.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Merriweather';font-style:normal;font-weight:300 900;font-display:swap;src:url(assets/fonts/Merriweather.woff2) format('woff2')}
+@font-face{font-family:'Open Sans';font-style:normal;font-weight:300 800;font-display:swap;src:url(assets/fonts/OpenSans.woff2) format('woff2')}
+:root{
+  /* marca de heredamos.com (variables de Elementor) */
+  --navy:#1D2B3F; --navy-2:#16223a; --slate:#34515F; --gold:#BB8B2E; --gold-l:#D3B574; --teal:#2D817B;
+  --band:#E6EDF1; --tint:#F3F6F8; --hero:#F7F9FA; --line:#D6DEE3; --ink:#1D2B3F; --ink-2:#4A5868;
+  --serif:'Merriweather',Georgia,serif; --sans:'Open Sans',system-ui,-apple-system,Segoe UI,sans-serif;
+  --wrap:1200px; --r:6px; --ease:cubic-bezier(.22,.8,.24,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);font-size:18px;line-height:1.6;color:var(--ink);background:#fff;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+[hidden]{display:none!important}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:12px;top:-60px;background:var(--navy);color:#fff;padding:12px 16px;border-radius:var(--r);z-index:99}
+.skip:focus{top:12px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+h1,h2{font-family:var(--serif);font-weight:400;line-height:1.25;letter-spacing:-.005em;color:var(--navy)}
+h1{font-size:clamp(40px,5vw,68px);font-weight:700;line-height:1.1;letter-spacing:-.015em}
+h2{font-size:clamp(30px,3.6vw,48px);line-height:1.15;letter-spacing:-.01em}
+h2.center{font-size:clamp(32px,4.6vw,64px);font-weight:700}
+h3{font-family:var(--sans);font-weight:700;font-size:18px;line-height:1.35;color:var(--navy)}
+.lead{font-size:clamp(17px,1.6vw,20px);color:var(--ink-2)}
+.center{text-align:center}
+
+/* botones: los de Farewill (4 px, 50 px de alto), en el dorado de su web */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:12px 28px;border-radius:50px;border:2px solid transparent;font-weight:700;font-size:17px;text-decoration:none;cursor:pointer;transition:transform .2s var(--ease),background-color .2s var(--ease),box-shadow .2s var(--ease)}
+.btn-gold{background:var(--gold-l);color:var(--navy)}
+.btn-gold:hover{background:#dcc188;transform:translateY(-2px);box-shadow:0 6px 16px rgba(29,43,63,.14)}
+.btn-line{background:#fff;color:var(--navy);border-color:var(--navy)}
+.btn-line:hover{transform:translateY(-2px);background:var(--tint)}
+.btn:active{transform:translateY(1px)}
+.btn svg{width:20px;height:20px;flex:none}
+
+/* cabecera */
+header.top{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-height:44px}
+.brand img{height:62px;width:auto}
+.nav{display:flex;align-items:center;gap:6px}
+.nav a{font-size:16px;font-weight:600;text-decoration:none;color:var(--navy);padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;background-image:linear-gradient(var(--gold),var(--gold));background-size:0 2px;background-position:12px 80%;background-repeat:no-repeat;transition:background-size .25s var(--ease)}
+.nav a:hover{background-size:calc(100% - 24px) 2px}
+.nav .tel{gap:8px;margin-left:8px}
+.nav .tel svg{width:18px;height:18px}
+
+/* 1 · hero: texto a la izquierda | imagen con etiqueta y ruta (Trust & Will) */
+.hero{padding:64px 0 72px}
+.hero .grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:56px}
+.hero h1{margin-bottom:22px;animation:asoma .9s var(--ease) both}
+.hero .lead{max-width:520px;margin:0 0 28px;font-size:18px;animation:asoma .9s var(--ease) .1s both}
+.enlace{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:22px;font-size:16px;font-weight:600;color:var(--navy);text-decoration:underline;text-underline-offset:4px}
+.enlace span{transition:transform .2s var(--ease)}.enlace:hover span{transform:translateX(3px)}
+.visual{position:relative;border-radius:16px;overflow:hidden;box-shadow:0 22px 50px rgba(29,43,63,.16)}
+.visual img{width:100%;aspect-ratio:560/470;object-fit:cover}
+.visual::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(22,34,58,.86),rgba(22,34,58,.55) 45%,rgba(22,34,58,.05) 80%)}
+.chip-h{position:absolute;left:28px;top:28px;z-index:2;display:flex;align-items:center;gap:12px;padding:10px 20px 10px 10px;border-radius:40px;background:rgba(255,255,255,.22);backdrop-filter:blur(6px);color:#fff;font-size:19px;font-weight:600;animation:sube .9s var(--ease) .3s both}
+.chip-h .tick{width:34px;height:34px;border-radius:50%;background:var(--gold-l) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231D2B3F' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/18px no-repeat}
+.ruta{position:absolute;left:44px;top:96px;z-index:2;list-style:none;color:#fff;font-size:16px;font-weight:600;text-shadow:0 1px 8px rgba(0,0,0,.45)}
+.ruta li{position:relative;padding:0 0 26px 26px;animation:sube .8s var(--ease) both}
+.ruta li:nth-child(1){animation-delay:.5s}.ruta li:nth-child(2){animation-delay:.65s}.ruta li:nth-child(3){animation-delay:.8s}
+.ruta li::before{content:"";position:absolute;left:0;top:5px;width:11px;height:11px;border-radius:50%;background:#fff}
+.ruta li:not(:last-child)::after{content:"";position:absolute;left:5px;top:20px;bottom:2px;border-left:2px dotted rgba(255,255,255,.8)}
+.eti{font-size:16px;font-weight:800;color:var(--navy);border-top:1px solid var(--navy);padding-top:14px;margin-bottom:40px}
+[data-enter]{animation:sube .9s var(--ease) both}
+[data-enter="2"]{animation-delay:.12s}[data-enter="3"]{animation-delay:.24s}[data-enter="4"]{animation-delay:.36s}
+@keyframes sube{from{opacity:0;translate:0 18px}to{opacity:1;translate:0 0}}
+.hero h1,.hero .lead{animation:asoma .9s var(--ease) both}.hero .lead{animation-delay:.1s}
+@keyframes asoma{from{translate:0 14px}to{translate:0 0}}
+
+/* 2 · banda con dos tarjetas de servicio (Farewill: dos tarjetas con precio) */
+.banda{background:var(--band);padding:88px 0 96px;margin-bottom:72px}
+.banda .intro{max-width:760px;margin:0 auto 48px}
+.banda .intro p{margin-top:14px;color:var(--ink-2)}
+.cards2{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.svc{background:#fff;border-radius:10px;padding:40px;box-shadow:0 2px 0 rgba(29,43,63,.04),0 14px 32px rgba(29,43,63,.07);display:flex;flex-direction:column}
+.svc h3{font-family:var(--sans);font-size:clamp(24px,2.2vw,30px);font-weight:600;padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:24px}
+.svc .cifra small{display:block;font-size:15px;color:var(--ink-2)}
+.svc .cifra b{display:block;font-family:var(--serif);font-weight:400;font-size:44px;line-height:1.15;color:var(--navy)}
+.svc .cifra em{display:block;font-style:normal;font-size:15px;font-weight:700;color:var(--gold);color:#8a6618;margin-top:2px}
+.svc p.txt{margin:18px 0 22px;color:var(--ink-2)}
+.checks{list-style:none;display:grid;gap:14px;border-top:1px solid var(--line);padding-top:22px}
+.checks li{display:grid;grid-template-columns:24px 1fr;gap:12px;font-size:16px;font-weight:600;line-height:1.45}
+.checks li::before{content:"";width:22px;height:22px;border-radius:50%;background:var(--gold-l) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231D2B3F' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/14px no-repeat;margin-top:1px}
+.svc .nota{margin-top:auto;padding-top:24px;font-size:15px;color:var(--ink-2)}
+.svc .nota b{color:var(--navy)}
+.cierra{text-align:center;margin-top:44px}
+.cierra h3{font-size:20px;margin-bottom:14px}
+
+/* 3 · qué es heredar en Cataluña + vídeo explicativo (Farewill: What is probate?) */
+.que{padding:72px 0 96px}
+.que .grid{display:grid;grid-template-columns:7fr 5fr;gap:56px;align-items:center}
+.que h2{margin-bottom:26px}
+.que h3{margin-top:22px}
+.que p{color:var(--ink-2);margin-top:6px;font-size:17px}
+.que .after{margin-top:30px}
+.que .after h3{font-size:20px;margin-bottom:12px}
+
+.film{position:relative;aspect-ratio:16/10;background:var(--navy);border-radius:10px;overflow:hidden;color:#fff;box-shadow:0 24px 50px rgba(29,43,63,.22);isolation:isolate}
+.film::before{content:"";position:absolute;inset:0;background:radial-gradient(120% 90% at 85% 10%,rgba(211,181,116,.22),transparent 55%),radial-gradient(90% 80% at 0% 100%,rgba(52,81,95,.9),transparent 60%);z-index:-1}
+.film .sc{position:absolute;inset:0;padding:clamp(24px,4vw,48px);display:flex;flex-direction:column;justify-content:center;opacity:0;visibility:hidden;transition:opacity .7s var(--ease),visibility 0s linear .7s}
+.film .sc.on{opacity:1;visibility:visible;transition:opacity .7s var(--ease)}
+.film .k{font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-l)}
+.film .big{font-family:var(--serif);font-size:clamp(44px,6vw,84px);line-height:1.05;color:var(--gold-l);margin:10px 0 14px}
+.film .l1{font-family:var(--serif);font-size:clamp(20px,2.2vw,28px);line-height:1.3;max-width:24ch}
+.film .l2{font-size:clamp(15px,1.3vw,17px);color:#cfd8de;margin-top:10px;max-width:46ch}
+.film .sc.on .big,.film .sc.on .l1,.film .sc.on .l2{animation:sube .8s var(--ease) both}
+.film .sc.on .l1{animation-delay:.15s}.film .sc.on .l2{animation-delay:.3s}
+.film .bar{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;gap:6px;padding:10px 12px;background:linear-gradient(transparent,rgba(13,20,32,.55))}
+.film .pp{width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.14);display:grid;place-items:center;cursor:pointer;flex:none}
+.film .pp:hover{background:rgba(255,255,255,.24)}
+.film .pp svg{width:18px;height:18px;fill:#fff}
+.film .caps{display:flex;flex:1;gap:0}
+.film .cap{flex:1;min-width:44px;height:44px;border:0;background:none;cursor:pointer;display:flex;align-items:center;padding:0 2px}
+.film .cap i{display:block;width:100%;height:4px;border-radius:2px;background:rgba(255,255,255,.25);overflow:hidden}
+.film .cap i b{display:block;height:100%;width:0;background:var(--gold-l)}
+.film .cap.done i b{width:100%}
+.film.pre .sc{opacity:0;visibility:hidden}
+.film .play0{position:absolute;inset:0;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;padding:clamp(24px,4vw,48px);padding-bottom:88px;border:0;background:transparent;color:#fff;text-align:left;cursor:pointer}
+.film .play0 .ic{width:76px;height:76px;border-radius:50%;background:var(--gold-l);display:grid;place-items:center;margin-bottom:18px;transition:transform .25s var(--ease)}
+.film .play0:hover .ic{transform:scale(1.06)}
+.film .play0 .ic svg{width:28px;height:28px;fill:var(--navy);margin-left:4px}
+.film .play0 b{font-family:var(--serif);font-weight:400;font-size:clamp(24px,2.8vw,36px);line-height:1.2;max-width:18ch}
+.film .play0 span{font-size:15px;color:#cfd8de;margin-top:8px}
+
+/* 4 · por qué: 3 columnas numeradas + artículos de texto (Trust & Will: How it works + Recommended) */
+.por{padding:72px 0 96px}
+.por h2{margin-bottom:18px}
+.por .sub{max-width:640px;margin:0 auto 56px;font-size:17px}
+.num3{list-style:none;display:grid;grid-template-columns:repeat(3,1fr)}
+.num3 li{padding:0 32px;border-left:1px solid var(--line)}
+.num3 li:first-child{border-left:0;padding-left:0}
+.num3 .n{display:block;font-size:18px;color:var(--navy);margin-bottom:6px}
+.num3 h3{font-family:var(--serif);font-weight:400;font-size:24px;margin-bottom:12px}
+.num3 p{font-size:16px;color:var(--ink-2)}
+.arts{margin-top:80px}
+.arts-top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:18px}
+.arts-top h3{font-family:var(--serif);font-weight:400;font-size:26px}
+.arts-top .enlace{margin-top:0}
+.arts-row{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.art{display:flex;flex-direction:column;justify-content:space-between;min-height:200px;padding:26px;border-radius:10px;background:var(--tint);text-decoration:none;transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+.art:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(29,43,63,.1)}
+.art b{font-family:var(--serif);font-weight:400;font-size:22px;line-height:1.3;color:var(--navy)}
+.art span{display:flex;justify-content:space-between;border-top:1px solid var(--gold);padding-top:12px;font-size:15px;font-weight:600}
+.art i{font-style:normal;transition:transform .2s var(--ease)}.art:hover i{transform:translateX(4px)}
+
+/* 5 · empieza con una consulta + calendario (Farewill: Get started with one, quick phone call) */
+.empieza{padding:72px 0 96px;background:var(--hero)}
+.empieza .grid{display:grid;grid-template-columns:5fr 6fr;gap:56px;align-items:start}
+.empieza h2{margin-bottom:16px}
+.empieza .lead{margin-bottom:24px}
+.pasos{list-style:none;display:grid;gap:18px;margin-bottom:30px}
+.pasos li{display:grid;grid-template-columns:24px 1fr;gap:14px}
+.pasos li::before{content:"";width:22px;height:22px;border-radius:50%;background:var(--gold-l) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231D2B3F' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/14px no-repeat;margin-top:3px}
+.pasos b{display:block;color:var(--navy)}
+.pasos span{font-size:16px;color:var(--ink-2)}
+.llama h3{font-size:16px;margin-bottom:10px}
+.estado{display:flex;align-items:center;gap:10px;margin-top:16px;font-size:15px;color:var(--ink-2)}
+.estado i{width:9px;height:9px;border-radius:50%;background:#9aa6b0;flex:none}
+.estado.abierto i{background:var(--teal);box-shadow:0 0 0 4px rgba(45,129,123,.16)}
+.estado.abierto b{color:#246963}
+
+.cal{background:#fff;border:1px solid var(--line);border-radius:10px;padding:28px;box-shadow:0 18px 40px rgba(29,43,63,.08)}
+.cal .ej{display:inline-block;font-size:14px;font-weight:700;letter-spacing:.06em;color:#8a6618;background:#f6efdf;border-radius:4px;padding:4px 10px;margin-bottom:12px}
+.cal h3{font-size:22px;font-family:var(--serif);font-weight:400;margin-bottom:4px}
+.cal .sub{font-size:15px;color:var(--ink-2);margin-bottom:18px}
+.cal legend{font-size:15px;font-weight:700;color:var(--navy);margin-bottom:10px}
+.cal fieldset{border:0;margin-bottom:20px}
+.dias{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.chip{min-height:48px;border:1.5px solid var(--line);background:#fff;border-radius:6px;cursor:pointer;font-size:15px;line-height:1.2;padding:6px 4px;transition:border-color .2s,background-color .2s,transform .2s var(--ease)}
+.chip small{display:block;font-size:14px;color:var(--ink-2)}
+.chip b{font-size:16px}
+.chip:hover{border-color:var(--slate);transform:translateY(-1px)}
+.chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+.chip[aria-pressed="true"] small{color:#cfd8de}
+.horas{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.campos{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:18px}
+.campo label{display:block;font-size:15px;font-weight:600;margin-bottom:6px}
+.campo input,.campo select{width:100%;min-height:48px;border:1.5px solid var(--line);border-radius:6px;padding:10px 12px;font-size:16px;background:#fff}
+.campo input:focus,.campo select:focus{border-color:var(--slate);outline:none;box-shadow:0 0 0 3px rgba(52,81,95,.18)}
+.campo.full{grid-column:1/-1}
+.err{display:block;color:#a12a2a;font-size:14px;margin-top:4px;min-height:0}
+.cal .btn{width:100%}
+.cal .aviso{font-size:14px;color:var(--ink-2);margin-top:12px;text-align:center}
+.hecho{text-align:center;padding:24px 8px}
+.hecho .ok{width:64px;height:64px;border-radius:50%;background:var(--gold-l);display:grid;place-items:center;margin:0 auto 16px}
+.hecho .ok svg{width:30px;height:30px}
+.hecho h3{margin-bottom:8px}
+.hecho p{color:var(--ink-2);font-size:16px}
+
+/* 6 · reseñas publicadas en su web */
+.resenas{padding:72px 0 96px}
+.resenas .intro{max-width:720px;margin:0 auto 44px}
+.resenas .intro p{color:var(--ink-2);margin-top:12px}
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.rs{border:1px solid var(--line);border-radius:10px;padding:28px;display:flex;flex-direction:column;gap:14px;background:#fff}
+.rs .est{color:var(--gold);letter-spacing:2px;font-size:18px}
+.rs q{quotes:none;font-size:16px;line-height:1.6;color:var(--ink)}
+.rs .quien{margin-top:auto;display:flex;align-items:center;gap:12px;font-size:15px}
+.rs .ini{width:40px;height:40px;border-radius:50%;background:var(--band);display:grid;place-items:center;font-weight:700;color:var(--slate)}
+.rs .quien b{display:block;color:var(--navy)}
+.rs .quien span{color:var(--ink-2)}
+
+/* 7 · preguntas (Farewill: Top questions + llamada + imagen) */
+.faq{padding:72px 0 96px}
+.faq h2{margin-bottom:40px}
+.panel{max-width:880px;margin:0 auto;background:var(--tint);border-radius:12px;padding:16px 36px}
+.panel details:first-of-type{border-top:0}.panel details:last-of-type{border-bottom:0}
+details{border-bottom:1px solid var(--line)}
+details:first-of-type{border-top:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:60px;padding:12px 0;font-weight:600;font-size:17px;color:var(--navy)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";width:12px;height:12px;border-right:2px solid var(--navy);border-bottom:2px solid var(--navy);transform:rotate(45deg) translate(-3px,-3px);transition:transform .25s var(--ease);flex:none}
+details[open] summary::after{transform:rotate(-135deg) translate(-3px,-3px)}
+details .r{padding:0 0 20px;color:var(--ink-2);font-size:16px}
+details .r p+p{margin-top:8px}
+.faq .mas{margin-top:36px}
+.faq .mas h3{font-size:16px;margin-bottom:6px}
+.faq .mas p{font-size:16px;color:var(--ink-2);margin-bottom:14px}
+
+/* pie */
+footer{background:var(--navy);color:#dfe6ea;padding:64px 0 36px;font-size:16px}
+footer .grid{display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:40px}
+footer img{height:84px;width:auto}
+footer h3{color:#fff;font-size:16px;margin-bottom:12px}
+footer a{text-decoration:none;display:inline-flex;min-height:44px;align-items:center}
+footer a:hover{color:#fff;text-decoration:underline}
+footer p{line-height:1.6}
+footer .base{border-top:1px solid rgba(255,255,255,.14);margin-top:44px;padding-top:20px;font-size:14px;color:#b9c4cc}
+
+/* barra fija del móvil */
+.fija{display:none}
+
+@media (max-width:1080px){
+  .hero .grid{gap:32px}
+}
+@media (max-width:860px){
+  body{font-size:17px}
+  .nav a:not(.tel){display:none}
+  .hero{padding:36px 0 48px}
+  .hero .grid{grid-template-columns:1fr;gap:28px}
+  .hero .ctas .btn{width:100%}
+  .visual img{aspect-ratio:4/3.2}
+  .num3{grid-template-columns:1fr;gap:28px}
+  .num3 li{padding:0;border-left:0;border-top:1px solid var(--line);padding-top:18px}
+  .num3 li:first-child{border-top:0;padding-top:0}
+  .arts{margin-top:56px}.arts-top{flex-wrap:wrap}
+  .arts-row{grid-template-columns:1fr}.art{min-height:150px}
+  .panel{padding:6px 18px}
+  .eti{margin-bottom:28px}
+  .banda,.que,.por,.empieza,.resenas,.faq{padding:48px 0 64px}
+  .banda{margin-bottom:48px}
+  .banda .intro{text-align:left}
+  .cards2,.que .grid,.empieza .grid,.cards3{grid-template-columns:1fr}
+  .svc{padding:28px 22px}
+  .que .grid{gap:36px}
+  .film{aspect-ratio:4/5}
+  .por h2,.por .sub,.resenas .intro,.faq h2{text-align:left}
+  .faq .mas{text-align:left}
+  footer .grid{grid-template-columns:1fr 1fr}
+  .cierra .btn,.que .after .btn,.faq .mas .btn,.llama .btn{width:100%}
+  .fija{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .35s var(--ease)}
+  .fija.ver{transform:none}
+  .fija .btn{flex:1;min-height:50px;padding:10px 12px;font-size:16px}
+  .fija .btn-line{flex:0 0 56px}
+  body{padding-bottom:0}
+}
+@media (max-width:520px){
+  .dias{grid-template-columns:repeat(5,1fr);gap:6px}
+  .horas{grid-template-columns:repeat(3,1fr)}
+  .campos{grid-template-columns:1fr}
+  .cal{padding:22px 16px}
+  footer .grid{grid-template-columns:1fr}
+  .brand img{height:46px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="Heredamos, inicio"><img src="assets/img/logo.webp" alt="Heredamos by Wealz" width="220" height="184"></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#servicios">Servicios</a>
+      <a href="#video">Herencias en Cataluña</a>
+      <a href="#consulta">Consulta gratuita</a>
+      <a href="#preguntas">Preguntas</a>
+      <a class="tel" href="tel:+34931854146"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>931 854 146</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+<!-- 1 · HERO -->
+<!-- 1 HERO -->
+<section class="hero" id="inicio">
+  <div class="wrap grid">
+    <div class="copy">
+      <h1>Tramita tu herencia con confianza.</h1>
+      <p class="lead">Heredar puede ser abrumador, pero no tienes que hacerlo solo. Somos abogados especialistas en derecho sucesorio catalán y te guiamos en cada etapa.</p>
+      <div class="ctas">
+        <a class="btn btn-gold" href="#consulta">Reservar consulta gratuita</a>
+      </div>
+      <a class="enlace" href="#video">Ver el vídeo de 1 minuto <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="visual">
+      <img src="assets/img/sala-560.webp" srcset="assets/img/sala-560.webp 560w, assets/img/sala-800.webp 800w" sizes="(max-width:860px) 92vw, 520px" alt="Sala de reuniones de Heredamos" width="560" height="525" fetchpriority="high">
+      <div class="chip-h"><span class="tick" aria-hidden="true"></span>Precio cerrado.</div>
+      <ol class="ruta" aria-label="Plazo"><li>Consulta gratuita</li><li>Plan con plazos y coste</li><li>Máximo 2 meses</li></ol>
+    </div>
+  </div>
+</section>
+
+<!-- 2 QUÉ CAMBIA + VÍDEO -->
+<section class="que" id="video">
+  <div class="wrap">
+    <p class="eti">Herencias en Cataluña</p>
+    <div class="grid">
+    <div class="film pre" id="film" role="region" aria-label="Vídeo: herencias en Cataluña en un minuto" aria-roledescription="vídeo">
+      <div class="sc on" data-s="0" aria-hidden="false">
+        <span class="k">Herencias en Cataluña · 1/6</span>
+        <span class="big">Codi Civil</span>
+        <p class="l1">Heredar en Cataluña tiene sus propias reglas.</p>
+        <p class="l2">La tramitación requiere dominar la normativa catalana y la estatal.</p>
+      </div>
+      <div class="sc" data-s="1" aria-hidden="true">
+        <span class="k">La legítima · 2/6</span>
+        <span class="big">1/4</span>
+        <p class="l1">Es la parte mínima que te corresponde por ley.</p>
+        <p class="l2">Si te excluyen sin causa válida o te dejan menos, tienes 10 años desde el fallecimiento para reclamarla.</p>
+      </div>
+      <div class="sc" data-s="2" aria-hidden="true">
+        <span class="k">Herencia con deudas · 3/6</span>
+        <span class="big">Bienes y deudas</span>
+        <p class="l1">No puedes aceptar los bienes y rechazar las deudas.</p>
+        <p class="l2">Si hay dudas, acepta a beneficio de inventario: respondes con lo heredado, nunca con tu dinero personal.</p>
+      </div>
+      <div class="sc" data-s="3" aria-hidden="true">
+        <span class="k">Donar o heredar · 4/6</span>
+        <span class="big">5 % – 9 %</span>
+        <p class="l1">En Cataluña, la donación tributa siempre con esa tarifa reducida.</p>
+        <p class="l2">La herencia puede tener una bonificación adicional sobre la cuota. Analizamos tu caso para decirte qué opción te ahorra más.</p>
+      </div>
+      <div class="sc" data-s="4" aria-hidden="true">
+        <span class="k">Vivienda heredada · 5/6</span>
+        <span class="big">Usufructo</span>
+        <p class="l1">El viudo o la viuda conserva el uso; los hijos, la nuda propiedad.</p>
+        <p class="l2">Cuando el usufructo se extingue, la nuda propiedad se convierte en propiedad plena.</p>
+      </div>
+      <div class="sc" data-s="5" aria-hidden="true">
+        <span class="k">Heredamos · 6/6</span>
+        <span class="big">2 meses</span>
+        <p class="l1">Tu herencia resuelta en un máximo de 2 meses.</p>
+        <p class="l2">Precio cerrado desde el primer día. Primera consulta gratuita.</p>
+      </div>
+
+      <button class="play0" id="play0" type="button" aria-label="Reproducir el vídeo de 1 minuto">
+        <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg></span>
+        <b>Herencias en Cataluña en 1 minuto</b>
+        <span>6 claves · sin sonido</span>
+      </button>
+
+      <div class="bar">
+        <button class="pp" id="pp" type="button" aria-label="Reproducir"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="ppi" d="M7 4.5v15l12-7.5z"/></svg></button>
+        <div class="caps" id="caps"></div>
+      </div>
+    </div>
+    <div class="txt">
+      <h2>¿Qué cambia al heredar en Cataluña?</h2>
+      <h3>Aquí manda el derecho civil catalán</h3>
+      <p>El Codi Civil de Catalunya tiene sus particularidades: el régimen de separación de bienes, la legítima de una cuarta parte o los pactos sucesorios que solo existen en nuestra comunidad.</p>
+      <h3>Heredar es también un proceso emocional</h3>
+      <p>Sabemos que los días posteriores a una defunción son abrumadores. Nos encargamos de toda la carga administrativa y tú recibes actualizaciones.</p>
+      <div class="after">
+        <h3>¿Tienes dudas sobre tu caso?</h3>
+        <a class="btn btn-gold" href="tel:+34931854146"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Llamar al 931 854 146</a>
+      </div>
+    </div>
+
+
+    </div>
+  </div>
+</section>
+
+<!-- 3 SERVICIOS -->
+<section class="banda" id="servicios">
+  <div class="wrap">
+    <div class="intro center">
+      <h2>¿En qué podemos ayudarte?</h2>
+      <p>Acompañamos a las familias desde la primera consulta gratuita hasta la resolución definitiva de todos los trámites hereditarios.</p>
+    </div>
+    <div class="cards2">
+      <article class="svc">
+        <h3>Tramitación de herencias</h3>
+        <div class="cifra"><small>Plazo máximo</small><b>2 meses</b><em>Precio cerrado desde el primer día</em></div>
+        <p class="txt">Nos encargamos de todos los trámites desde el certificado de defunción hasta la adjudicación final.</p>
+        <ul class="checks">
+          <li>Certificados de defunción, últimas voluntades y seguros</li>
+          <li>Liquidación del Impuesto de Sucesiones en Cataluña</li>
+          <li>Firma de la aceptación de herencia ante notario</li>
+          <li>Inscripción en el Registro de la Propiedad y cambios de titularidad</li>
+        </ul>
+        <p class="nota"><b>Incluido:</b> notaría, impuesto de sucesiones, registro de la propiedad y gestión fiscal completa. Sin sorpresas ni costes ocultos.</p>
+      </article>
+      <article class="svc">
+        <h3>Planificación sucesoria</h3>
+        <div class="cifra"><small>La legítima en Cataluña</small><b>1/4</b><em>Una cuarta parte, según el Codi Civil de Catalunya</em></div>
+        <p class="txt">Protege tu patrimonio y minimiza el impacto fiscal antes de que sea necesario tramitar una herencia.</p>
+        <ul class="checks">
+          <li>Testamentos y pactos sucesorios</li>
+          <li>Optimización del Impuesto de Sucesiones en Cataluña</li>
+          <li>Estrategias para proteger el patrimonio familiar</li>
+          <li>Documento de voluntades anticipadas</li>
+        </ul>
+        <p class="nota"><b>Primera consulta gratuita</b> para evaluar tu caso sin compromiso. Si te resulta más cómodo, nos desplazamos a tu domicilio.</p>
+      </article>
+    </div>
+    <div class="cierra">
+      <h3>Cuéntanos tu caso: la primera consulta es gratuita</h3>
+      <a class="btn btn-gold" href="#consulta">Elegir día y hora</a>
+    </div>
+  </div>
+</section>
+
+<!-- 4 POR QUÉ + ARTÍCULOS -->
+<section class="por" id="por-que">
+  <div class="wrap">
+    <p class="eti">Cómo trabajamos</p>
+    <h2 class="center">¿Por qué elegir Heredamos?</h2>
+    <p class="lead center sub">Gestión de herencias ágil, transparente y humana, para que cierres el proceso sin estrés ni complicaciones legales.</p>
+    <ol class="num3">
+      <li><span class="n">1</span><h3>Rapidez garantizada</h3><p>Tramitación completa en un tiempo máximo de 2 meses. Primera consulta gratuita para evaluar tu caso sin compromiso.</p></li>
+      <li><span class="n">2</span><h3>Ahorro fiscal</h3><p>Especialistas en optimización del Impuesto de Sucesiones y en normativa civil catalana, para proteger el patrimonio familiar.</p></li>
+      <li><span class="n">3</span><h3>Transparencia total</h3><p>Desde el primer día sabrás los plazos y los costes. Sin sorpresas. Un gestor personal te mantiene informado.</p></li>
+    </ol>
+    <div class="arts">
+      <div class="arts-top"><h3>Artículos para entender tu caso</h3><a class="enlace" href="https://heredamos.com/blog-herencias-barcelona/">Ver todos los artículos <span aria-hidden="true">→</span></a></div>
+      <div class="arts-row">
+        <a class="art" href="https://heredamos.com/herencia-con-deudas-cataluna/"><b>Herencia con deudas en Cataluña</b><span>Herencias <i aria-hidden="true">→</i></span></a>
+        <a class="art" href="https://heredamos.com/conflicto-entre-herederos/"><b>Conflicto entre herederos</b><span>Herencias <i aria-hidden="true">→</i></span></a>
+        <a class="art" href="https://heredamos.com/blog-herencias-barcelona/"><b>Guía rápida: trámites de herencia</b><span>Herencias <i aria-hidden="true">→</i></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5 PREGUNTAS -->
+<section class="faq" id="preguntas">
+  <div class="wrap">
+    <p class="eti">Preguntas</p>
+    <div>
+      <h2 class="center">Preguntas frecuentes sobre herencias en Barcelona</h2>
+      <div class="panel">
+      <details><summary>¿Cuánto tarda la tramitación de una herencia en Barcelona?</summary><div class="r"><p>Nos comprometemos a cerrar la tramitación de tu herencia en un plazo máximo de 2 meses. El proceso incluye la obtención de certificados, la liquidación del impuesto de sucesiones y la firma ante notario.</p></div></details>
+      <details><summary>¿Qué documentos necesito para tramitar una herencia?</summary><div class="r"><p>Los básicos son el certificado de defunción, el certificado de últimas voluntades, el testamento o declaración de herederos y el DNI de todos los herederos. Nos encargamos de obtener toda la documentación necesaria.</p></div></details>
+      <details><summary>¿Cuánto cuesta tramitar una herencia en Barcelona?</summary><div class="r"><p>Depende de la complejidad del caso y del valor de los bienes. Trabajamos con precio cerrado desde el primer momento, sin sorpresas ni costes ocultos.</p></div></details>
+      <details><summary>¿Se puede impugnar un testamento?</summary><div class="r"><p>Sí, si hay motivos legales que lo justifiquen: que se haya hecho bajo presión o engaño, que la persona no tuviera capacidad mental suficiente, que no cumpla los requisitos legales o que se haya perjudicado la legítima. Necesitas pruebas y hacerlo dentro de los plazos legales.</p></div></details>
+      <details><summary>¿Cuánto dinero se puede heredar sin pagar impuestos?</summary><div class="r"><p>Depende de la comunidad autónoma y del parentesco con la persona fallecida. Cada caso es distinto, pero si eres familiar directo, lo más probable es que no tengas que pagar o que sea muy poco.</p></div></details>
+      </div>
+      <div class="mas center">
+        <h3>Llámanos hoy</h3>
+        <p>Te ayudamos a saber qué trámites necesitas, cuánto tardan y qué opción te ahorra más.</p>
+        <a class="btn btn-gold" href="tel:+34931854146"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>931 854 146</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 OPINIONES -->
+<section class="resenas" id="familias">
+  <div class="wrap">
+    <p class="eti">Opiniones</p>
+    <div class="intro center">
+      <h2>Lo que dicen las familias sobre Heredamos</h2>
+      <p>La tranquilidad de nuestros clientes es nuestra mejor métrica.</p>
+    </div>
+    <div class="cards3">
+      <figure class="rs"><span class="est" aria-label="Reseña publicada en Google">★★★★★</span><blockquote><q>Me recomendaron los servicios de Heredamos para resolver la herencia de mi marido tras su fallecimiento y fue un acierto ya que lo pusieron muy fácil al hacerse cargo de todos los trámites. […] Sin duda muy recomendables sus servicios al 100 %.</q></blockquote><figcaption class="quien"><span class="ini" aria-hidden="true">M</span><span><b>M. P.</b><span>20 de mayo de 2026</span></span></figcaption></figure>
+      <figure class="rs"><span class="est" aria-label="Reseña publicada en Google">★★★★★</span><blockquote><q>Nos han llevado toda la gestión de la herencia y nuestra experiencia ha sido gratamente positiva, se han encargado de todo hasta el final. Estoy impresionada con el nivel de atención y profesionalidad que recibí, bien guiada en todo momento.</q></blockquote><figcaption class="quien"><span class="ini" aria-hidden="true">J</span><span><b>J. G.</b><span>4 de junio de 2026</span></span></figcaption></figure>
+      <figure class="rs"><span class="est" aria-label="Reseña publicada en Google">★★★★★</span><blockquote><q lang="ca">Molt agraïts pel tracte rebut i molt bona atenció i paciència de l'Ariadna.</q></blockquote><figcaption class="quien"><span class="ini" aria-hidden="true">A</span><span><b>A. C.</b><span>16 de julio de 2026</span></span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 7 CONSULTA -->
+<section class="empieza" id="consulta">
+  <div class="wrap">
+    <p class="eti">Consulta gratuita</p>
+    <div class="grid">
+    <div>
+      <h2>Empieza con una consulta gratuita</h2>
+      <p class="lead">Cuéntanos tu caso y un abogado especialista en herencias te contactará.</p>
+      <ol class="pasos">
+        <li><div><b>Te llamamos en menos de 24h</b><span>Un especialista revisa tu caso y resuelve tus primeras dudas.</span></div></li>
+        <li><div><b>Estudiamos tu caso</b><span>Testamento, bienes, herederos y situación fiscal: un plan claro con trámites, plazos y coste total.</span></div></li>
+        <li><div><b>Nos ocupamos de todo</b><span>Un gestor personal te acompaña de principio a fin.</span></div></li>
+      </ol>
+      <div class="llama">
+        <h3>¿Prefieres llamar?</h3>
+        <a class="btn btn-line" href="tel:+34931854146"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>931 854 146</a>
+        <p class="estado" id="estado"><i></i><span>Lunes a jueves de 9:00 a 19:00 · viernes de 9:00 a 15:00</span></p>
+      </div>
+    </div>
+
+    <form class="cal" id="cal" novalidate>
+      <span class="ej">EJEMPLO · CALENDARIO DE DEMOSTRACIÓN</span>
+      <h3>Elige día y hora para tu consulta</h3>
+      <p class="sub">Consulta gratuita y sin compromiso, por teléfono o en nuestra sede de Còrsega con Balmes.</p>
+      <div id="calForm">
+        <fieldset><legend>Día</legend><div class="dias" id="dias"></div></fieldset>
+        <fieldset><legend>Hora</legend><div class="horas" id="horas"></div></fieldset>
+        <div class="campos">
+          <div class="campo"><label for="nom">Nombre</label><input id="nom" name="nom" autocomplete="given-name"><span class="err" id="eNom"></span></div>
+          <div class="campo"><label for="tel">Teléfono</label><input id="tel" name="tel" type="tel" inputmode="tel" autocomplete="tel"><span class="err" id="eTel"></span></div>
+          <div class="campo full"><label for="mot">¿En qué podemos ayudarte?</label>
+            <select id="mot" name="mot"><option>Tramitación herencia</option><option>Impuesto sucesiones</option><option>Testamento</option><option>Consulta general</option></select></div>
+        </div>
+        <button class="btn btn-gold" type="submit">Reservar consulta gratuita</button>
+        <p class="aviso">Página de demostración: el formulario no envía datos a ningún sitio.</p>
+      </div>
+      <div class="hecho" id="hecho" hidden>
+        <div class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="#1D2B3F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+        <h3 id="hechoT">Consulta reservada</h3>
+        <p id="hechoP"></p>
+        <p class="aviso">EJEMPLO: vista simulada. No se ha enviado nada.</p>
+      </div>
+    </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="grid">
+      <div><img src="assets/img/logo-blanco.webp" alt="Heredamos by Wealz" width="200" height="173" loading="lazy"></div>
+      <div><h3>Nuestra sede</h3><p>C/ Còrsega 270 / Balmes 150, Ent. 4<br>08008 Barcelona</p><p>Metro Diagonal (L3 y L5) y Provença (FGC)</p></div>
+      <div><h3>Horario</h3><p>Lunes a jueves: 9:00 - 19:00<br>Viernes: 9:00 - 15:00</p></div>
+      <div><h3>Contacto</h3><a href="tel:+34931854146">931 854 146</a><br><a href="mailto:info@heredamos.com">info@heredamos.com</a></div>
+    </div>
+    <p class="base">Heredamos: especialistas en derecho sucesorio. Prestamos servicios de gestoría administrativa, trámites hereditarios, fiscalidad e inmobiliario. · Vista previa de demostración, no publicada.</p>
+  </div>
+</footer>
+
+<div class="fija" id="fija">
+  <a class="btn btn-gold" href="#consulta">Reservar consulta gratuita</a>
+  <a class="btn btn-line" href="tel:+34931854146" aria-label="Llamar al 931 854 146"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></a>
+</div>
+
+<script>
+(function(){
+  'use strict';
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---------- vídeo explicativo: 6 escenas de 10 s ---------- */
+  var film = document.getElementById('film'), scs = film.querySelectorAll('.sc'), caps = document.getElementById('caps');
+  var pp = document.getElementById('pp'), ppi = document.getElementById('ppi'), play0 = document.getElementById('play0');
+  var N = scs.length, DUR = 10000, cur = 0, t0 = 0, acc = 0, playing = false, raf = 0;
+  var PLAY = 'M7 4.5v15l12-7.5z', PAUSE = 'M6 4.5h4v15H6zm8 0h4v15h-4z';
+  for (var i = 0; i < N; i++) {
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'cap';
+    b.setAttribute('aria-label', 'Ir a la clave ' + (i + 1) + ' de ' + N);
+    b.innerHTML = '<i><b></b></i>'; b.dataset.i = i;
+    b.addEventListener('click', function(){ ended = false; go(+this.dataset.i); if (!playing) start(); });
+    caps.appendChild(b);
+  }
+  var capEls = caps.querySelectorAll('.cap');
+  function show(n){
+    scs.forEach(function(s, k){ var on = k === n; s.classList.toggle('on', on); s.setAttribute('aria-hidden', on ? 'false' : 'true'); });
+    capEls.forEach(function(c, k){ c.classList.toggle('done', k < n); c.querySelector('b').style.width = k < n ? '100%' : '0'; });
+  }
+  function go(n){ cur = (n + N) % N; acc = 0; t0 = performance.now(); show(cur); }
+  var ended = false;
+  function tick(now){
+    if (!playing) return;
+    var p = (acc + now - t0) / DUR;
+    if (p >= 1) {
+      if (cur === N - 1) { capEls[cur].querySelector('b').style.width = '100%'; stop(); ended = true; return; }
+      go(cur + 1); p = 0;
+    }
+    capEls[cur].querySelector('b').style.width = (p * 100).toFixed(1) + '%';
+    raf = requestAnimationFrame(tick);
+  }
+  function start(){
+    play0.hidden = true; film.classList.remove('pre');
+    if (ended) { ended = false; go(0); }
+    playing = true; t0 = performance.now(); ppi.setAttribute('d', PAUSE); pp.setAttribute('aria-label', 'Pausar');
+    raf = requestAnimationFrame(tick);
+  }
+  function stop(){
+    if (playing) acc += performance.now() - t0;
+    playing = false; cancelAnimationFrame(raf); ppi.setAttribute('d', PLAY); pp.setAttribute('aria-label', 'Reproducir');
+  }
+  pp.addEventListener('click', function(){ if (playing) stop(); else start(); });
+  play0.addEventListener('click', function(){ go(0); start(); pp.focus(); });
+  /* con movimiento reducido no avanza solo: se pasa de clave en clave con los botones */
+  if (reduce) { DUR = 1e12; }
+  /* se pausa si sale de pantalla */
+  if ('IntersectionObserver' in window) new IntersectionObserver(function(es){ es.forEach(function(e){ if (!e.isIntersecting && playing) stop(); }); }, {threshold: .2}).observe(film);
+
+  /* ---------- horario: abierto ahora (hora de Barcelona) ---------- */
+  var est = document.getElementById('estado');
+  try {
+    var parts = new Intl.DateTimeFormat('es-ES', {timeZone: 'Europe/Madrid', weekday: 'short', hour: 'numeric', minute: 'numeric', hour12: false}).formatToParts(new Date());
+    var get = function(t){ var p = parts.find(function(x){ return x.type === t; }); return p ? p.value : ''; };
+    var wd = get('weekday').toLowerCase().slice(0, 2), h = +get('hour') + (+get('minute')) / 60;
+    var dias = {lu: 1, ma: 2, mi: 3, ju: 4, vi: 5, 'sá': 6, sa: 6, do: 0}, d = dias[wd];
+    var cierre = d >= 1 && d <= 4 ? 19 : d === 5 ? 15 : 0;
+    if (cierre && h >= 9 && h < cierre) { est.classList.add('abierto'); est.querySelector('span').innerHTML = '<b>Abierto ahora</b> · hasta las ' + cierre + ':00'; }
+  } catch (e) {}
+
+  /* ---------- calendario de demostración (EJEMPLO: no envía nada) ---------- */
+  var diasEl = document.getElementById('dias'), horasEl = document.getElementById('horas');
+  var DN = ['dom', 'lun', 'mar', 'mié', 'jue', 'vie', 'sáb'], MN = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+  var DL = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'], ML = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+  var selDia = null, selHora = null, list = [], dt = new Date(); dt.setHours(12, 0, 0, 0);
+  while (list.length < 5) { dt.setDate(dt.getDate() + 1); if (dt.getDay() >= 1 && dt.getDay() <= 5) list.push(new Date(dt)); }
+  function pressed(container, btn){ container.querySelectorAll('.chip').forEach(function(c){ c.setAttribute('aria-pressed', c === btn ? 'true' : 'false'); }); }
+  function horas(d){
+    var hs = d.getDay() === 5 ? ['9:30', '10:30', '11:30', '12:30', '13:30', '14:00'] : ['9:30', '10:30', '12:00', '13:00', '16:00', '17:00', '17:30', '18:00'];
+    horasEl.innerHTML = ''; selHora = null;
+    hs.forEach(function(x, k){ var b = document.createElement('button'); b.type = 'button'; b.className = 'chip'; b.setAttribute('aria-pressed', 'false'); b.innerHTML = '<b>' + x + '</b>';
+      b.addEventListener('click', function(){ selHora = x; pressed(horasEl, b); }); horasEl.appendChild(b); if (k === 1) { selHora = x; b.setAttribute('aria-pressed', 'true'); } });
+  }
+  list.forEach(function(d, k){
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'chip'; b.setAttribute('aria-pressed', 'false');
+    b.setAttribute('aria-label', DL[d.getDay()] + ' ' + d.getDate() + ' de ' + ML[d.getMonth()]);
+    b.innerHTML = '<small>' + DN[d.getDay()] + '</small><b>' + d.getDate() + '</b><small>' + MN[d.getMonth()] + '</small>';
+    b.addEventListener('click', function(){ selDia = d; pressed(diasEl, b); horas(d); });
+    diasEl.appendChild(b); if (k === 0) { selDia = d; b.setAttribute('aria-pressed', 'true'); horas(d); }
+  });
+  var form = document.getElementById('cal');
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var nom = form.nom.value.trim(), tel = form.tel.value.replace(/\D/g, ''), ok = true;
+    document.getElementById('eNom').textContent = nom ? '' : 'Escribe tu nombre.'; if (!nom) ok = false;
+    var tOk = tel.length === 9 || (tel.length === 11 && tel.indexOf('34') === 0);
+    document.getElementById('eTel').textContent = tOk ? '' : 'Escribe un teléfono de 9 cifras.'; if (!tOk) ok = false;
+    if (!ok) { (nom ? form.tel : form.nom).focus(); return; }
+    document.getElementById('calForm').hidden = true;
+    document.getElementById('hechoT').textContent = 'Consulta reservada, ' + nom.split(' ')[0];
+    document.getElementById('hechoP').textContent = DL[selDia.getDay()].replace(/^./, function(c){ return c.toUpperCase(); }) + ' ' + selDia.getDate() + ' de ' + ML[selDia.getMonth()] + ' a las ' + selHora + ' · ' + form.mot.value + '. Un abogado especialista en herencias te llamará a esa hora.';
+    var h = document.getElementById('hecho'); h.hidden = false; h.setAttribute('tabindex', '-1'); h.focus();
+  });
+
+  /* ---------- barra fija del móvil: fuera del hero y de la reserva ---------- */
+  var fija = document.getElementById('fija'), hero = document.getElementById('inicio'), cons = document.getElementById('consulta');
+  if ('IntersectionObserver' in window) {
+    var vis = {h: true, c: false};
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.target === hero) vis.h = e.isIntersecting; else vis.c = e.isIntersecting; }); fija.classList.toggle('ver', !vis.h && !vis.c); });
+    io.observe(hero); io.observe(cons);
+  }
+})();
+</script>
+</body>
+</html>
